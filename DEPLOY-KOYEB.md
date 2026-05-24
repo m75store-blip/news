@@ -8,7 +8,7 @@
 
 1. افتح الرابط:
 
-   **https://app.koyeb.com/deploy?type=git&builder=dockerfile&repository=github.com/M75v1/tawjihii-news&branch=main&name=tawjihii-news&ports=3000;http;/&env[NODE_ENV]=production&env[ADMIN_USER]=M75.zz**
+   **https://app.koyeb.com/deploy?type=git&builder=dockerfile&repository=github.com/m75store-blip/news&branch=main&name=tawjihii-news&ports=3000;http;/&env[NODE_ENV]=production&env[ADMIN_USER]=M75.zz**
 
 2. سجّل الدخول بحساب **GitHub** واربط المستودع.
 3. في **Environment variables** أضف:
@@ -23,7 +23,7 @@
 
 1. ادخل إلى [app.koyeb.com](https://app.koyeb.com)
 2. **Create Web Service** → **GitHub**
-3. اختر المستودع: `M75v1/tawjihii-news` — الفرع `main`
+3. اختر المستودع: `m75store-blip/news` — الفرع `main`
 4. **Builder:** Dockerfile (أو Buildpack إذا أردت بدون Docker)
 5. **Instance:** Nano (مجاني)
 6. **Ports:** `3000` — HTTP — المسار `/`

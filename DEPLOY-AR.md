@@ -11,7 +11,7 @@
 1. ادخل إلى [render.com](https://render.com) وسجّل بحساب GitHub.
 2. افتح رابط النشر المباشر:
 
-   **https://render.com/deploy?repo=https://github.com/M75v1/tawjihii-news**
+   **https://render.com/deploy?repo=https://github.com/m75store-blip/news**
 
 ### الخطوة 2 — الإعداد
 
@@ -49,7 +49,7 @@ https://tawjihii-news.onrender.com/api/news
 ## الخيار 2: Render يدوياً (بدون Blueprint)
 
 1. [dashboard.render.com](https://dashboard.render.com) → **New +** → **Web Service**
-2. اربط مستودع: `M75v1/tawjihii-news`
+2. اربط مستودع: `m75store-blip/news`
 3. الإعدادات:
    - **Build Command:** `npm install`
    - **Start Command:** `npm start`
@@ -67,7 +67,7 @@ https://tawjihii-news.onrender.com/api/news
 
 راجع الدليل الكامل: **[DEPLOY-KOYEB.md](./DEPLOY-KOYEB.md)**
 
-[![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?type=git&builder=dockerfile&repository=github.com/M75v1/tawjihii-news&branch=main&name=tawjihii-news&ports=3000;http;/&env[NODE_ENV]=production&env[ADMIN_USER]=M75.zz)
+[![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?type=git&builder=dockerfile&repository=github.com/m75store-blip/news&branch=main&name=tawjihii-news&ports=3000;http;/&env[NODE_ENV]=production&env[ADMIN_USER]=M75.zz)
 
 ---
 

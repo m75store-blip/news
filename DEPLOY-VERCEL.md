@@ -4,7 +4,7 @@
 
 1. ادخل إلى [vercel.com](https://vercel.com) وسجّل بحساب **GitHub**.
 2. اضغط **Add New → Project**.
-3. اختر المستودع: `M75v1/tawjihii-news`.
+3. اختر المستودع: `m75store-blip/news`.
 4. اضغط **Import**.
 
 ## الخطوة 2 — إعداد المشروع
@@ -71,4 +71,4 @@ https://YOUR-PROJECT.vercel.app/api/news
 
 ## رابط سريع
 
-**https://vercel.com/new/clone?repository-url=https://github.com/M75v1/tawjihii-news**
+**https://vercel.com/new/clone?repository-url=https://github.com/m75store-blip/news**

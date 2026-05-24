@@ -62,7 +62,7 @@ GET /api/news
 
 ### Vercel
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/M75v1/tawjihii-news)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/m75store-blip/news)
 
 **دليل Vercel بالعربية:** [DEPLOY-VERCEL.md](./DEPLOY-VERCEL.md)
 
@@ -72,7 +72,7 @@ GET /api/news
 
 ### Koyeb
 
-[![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?type=git&builder=dockerfile&repository=github.com/M75v1/tawjihii-news&branch=main&name=tawjihii-news&ports=3000;http;/&env[NODE_ENV]=production&env[ADMIN_USER]=M75.zz)
+[![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?type=git&builder=dockerfile&repository=github.com/m75store-blip/news&branch=main&name=tawjihii-news&ports=3000;http;/&env[NODE_ENV]=production&env[ADMIN_USER]=M75.zz)
 
 **دليل Koyeb بالعربية:** [DEPLOY-KOYEB.md](./DEPLOY-KOYEB.md)
 
@@ -82,7 +82,7 @@ GET /api/news
 
 ### Render (بديل)
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/M75v1/tawjihii-news)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/m75store-blip/news)
 
 **دليل Render:** [DEPLOY-AR.md](./DEPLOY-AR.md)
 
